@@ -1,11 +1,36 @@
-<div align="center">
+Attendly 📚
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+My personal attendance tracker, built because my college didn't provide one.
 
-  <h1>Built with AI Studio</h2>
+Attendly is a simple attendance management app I built for myself using Google AI Studio. Instead of manually calculating attendance and worrying about the 75% requirement, I decided to build something that does the maths for me.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+✨ Features
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- 📊 Attendance Dashboard – Track overall and subject-wise attendance.
+- 🎯 75% Target Tracker – Know where you stand in every subject.
+- 🏃 Bunk Calculator – Find out how many classes you can safely bunk.
+- 📅 Timetable – Keep track of your daily class schedule.
+- 🔮 Attendance Predictions – See when you'll reach your target if you attend upcoming classes.
+- 💾 Local Data Storage – Keep your attendance data on your device.
+- 📤 Import & Export – Backup and restore your attendance records.
 
-</div>
+🤓 Why Attendly?
+
+I'm not exactly the guy who attends every class. I'm more of a calculated bunker.
+
+I like bunking classes, but I also like staying above 75%. So, instead of taking unnecessary risks, I built an app to calculate them.
+
+Work smart. Bunk calculated. 😂
+
+🛠️ Built With
+
+- Google AI Studio
+- [Add your actual tech stack here]
+
+📲 Want to try Attendly?
+
+Interested in using the app? Just DM me on Instagram.
+
+Instagram: "@nithinjr46" (https://www.instagram.com/nithinjr46/)
+
+Built by a student, for students who believe attendance is a game of mathematics.
