@@ -31,7 +31,7 @@ Work smart. Bunk calculated. 😂
 
 Interested in using the app? Just DM me.
 
-WhatsApp: "Get Attendly on WhatsApp" (https://wa.me/918088945524?text=Hey%20Nithin!%20I%27m%20interested%20in%20trying%20Attendly.%20Can%20you%20share%20the%20app%3F)
+WhatsApp: "Get Attendly on WhatsApp" (https://wa.me/918088944524?text=Hey%20Nithin!%20I%27m%20interested%20in%20trying%20Attendly.%20Can%20you%20share%20the%20app%3F)
 
 Instagram: "@nithinjr46" (https://www.instagram.com/nithinjr46/)
 
